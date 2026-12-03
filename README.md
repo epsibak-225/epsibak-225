@@ -13,10 +13,10 @@
   <a href="YOUR_PORTFOLIO_LINK">
     <img src="https://img.shields.io/badge/PORTFOLIO-Visit-purple?style=for-the-badge"/>
   </a>
-  <a href="YOUR_LINKEDIN_LINK">
+  <a href="https://www.linkedin.com/in/epsiba-k-258430321/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="kepsiba24@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge"/>
   </a>
 </p>
@@ -25,7 +25,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Student / Graduate
+- 🎓 Electronics and Communication Engineering student
 - 💻 Interested in Full Stack Development
 - 🌱 Currently learning Java, Spring Boot and React
 - 🎯 Interested in developing real-world projects
